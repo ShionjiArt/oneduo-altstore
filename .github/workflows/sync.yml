@@ -2,10 +2,10 @@ name: Sync AltStore source
 
 on:
   schedule:
-    # Every 2 hours at :23 (off the busy top of the hour). Upstream changes ~1-2 times a day,
-    # so this keeps the lag around an hour on average while staying a light, courteous load.
+    # Every 4 hours at :23 (off the busy top of the hour). Upstream changes ~1-2 times a day;
+    # a few hours of lag is fine, and it keeps the load light (6 runs/day).
     # Run the workflow manually (workflow_dispatch) to sync immediately.
-    - cron: "23 */2 * * *"
+    - cron: "23 */4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
