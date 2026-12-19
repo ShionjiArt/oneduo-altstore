@@ -26,6 +26,7 @@ import tempfile
 import urllib.request
 import zipfile
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 UPSTREAM_URL = "https://dl.oneduo.app/source.json"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -201,6 +202,22 @@ def format_date(dt):
     return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+STABLE_EPOCH = datetime(2000, 1, 1, tzinfo=timezone.utc)
+
+
+def fallback_date(meta):
+    """A deterministic date for a version whose upstream date can't be parsed."""
+    try:
+        return parsedate_to_datetime(meta["lastModified"]).astimezone(timezone.utc).replace(microsecond=0)
+    except Exception:
+        return STABLE_EPOCH
+
+
+def version_key(text):
+    """'3.0.10' -> (3, 0, 10); non-numeric parts are ignored."""
+    return tuple(int(part) for part in re.findall(r"\d+", str(text or "")))
+
+
 def clean_hex(value):
     value = str(value or "").lstrip("#")
     return value if re.fullmatch(r"[0-9A-Fa-f]{6}", value) else None
@@ -234,13 +251,17 @@ def build_source(upstream, cache):
         try:
             date = parse_date(entry.get("versionDate"))
         except Exception:
-            date = datetime.now(timezone.utc).replace(microsecond=0)
-            log(f"note: {name} {meta['version']} has unparseable date {entry.get('versionDate')!r}")
+            # Fall back to a stable value (never "now"), or source.json would change and be
+            # committed on every run.
+            date = fallback_date(meta)
+            log(f"note: {name} {meta['version']} has unparseable date {entry.get('versionDate')!r}; using {format_date(date)}")
         groups.setdefault(bundle_id, []).append((date, entry, meta))
 
     apps = []
     for bundle_id, items in groups.items():
-        items.sort(key=lambda item: item[0], reverse=True)
+        # AltStore treats versions[0] as the latest, so order by the IPA's real version/build
+        # (dates only break ties; a fallback date must never reorder versions).
+        items.sort(key=lambda item: (version_key(item[2]["version"]), version_key(item[2]["buildVersion"]), item[0]), reverse=True)
         _, newest, _ = items[0]
 
         versions = []

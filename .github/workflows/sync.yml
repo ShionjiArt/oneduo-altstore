@@ -2,8 +2,10 @@ name: Sync AltStore source
 
 on:
   schedule:
-    # Every 30 minutes (GitHub may delay scheduled runs a little).
-    - cron: "7,37 * * * *"
+    # Every 2 hours at :23 (off the busy top of the hour). Upstream changes ~1-2 times a day,
+    # so this keeps the lag around an hour on average while staying a light, courteous load.
+    # Run the workflow manually (workflow_dispatch) to sync immediately.
+    - cron: "23 */2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
