@@ -1,6 +1,23 @@
 {
   "schema": 1,
   "ipas": {
+    "https://dl.oneduo.app/douduo/v3.1.2/DouDuo-3.1.2-unsigned.ipa": {
+      "bundleIdentifier": "me.rrmm.douduo",
+      "version": "3.1.2",
+      "buildVersion": "161",
+      "minOSVersion": "26.0",
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
+        "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
+        "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
+        "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+      },
+      "size": 24562638,
+      "sha256": "f899a7b0424d3b8c86f2290a61da018a04b9e5172a3837bb5cf0e580d29b8e9d",
+      "etag": "\"869da21a8570a39a3823bce464eee5c1\"",
+      "lastModified": "Tue, 22 Dec 2026 10:40:23 GMT"
+    },
     "https://dl.oneduo.app/douduo/v3.1.1/DouDuo-3.1.1-unsigned.ipa": {
       "bundleIdentifier": "me.rrmm.douduo",
       "version": "3.1.1",
@@ -17,23 +34,6 @@
       "sha256": "0115f7e0c4d0595de6c18a8c7d433a4f65b49ff6f52b62798947ef0e464a02af",
       "etag": "\"0e373a97f48c7a597b2a14607039953f\"",
       "lastModified": "Mon, 21 Dec 2026 13:10:59 GMT"
-    },
-    "https://dl.oneduo.app/douduo/v3.1.0/DouDuo-3.1.0-unsigned.ipa": {
-      "bundleIdentifier": "me.rrmm.douduo",
-      "version": "3.1.0",
-      "buildVersion": "159",
-      "minOSVersion": "26.0",
-      "entitlements": [],
-      "privacy": {
-        "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
-        "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
-        "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
-        "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
-      },
-      "size": 24535315,
-      "sha256": "8d9c8bb3e60015c245a4c9ebd8350af89b02a5159c5ab7b5d81dff475045212e",
-      "etag": "\"26a354859ea586c37f45104f0462e505\"",
-      "lastModified": "Sun, 20 Dec 2026 07:25:02 GMT"
     },
     "https://dl.oneduo.app/guoduo/v2.0/GuoDuo-2.0-unsigned.ipa": {
       "bundleIdentifier": "me.rrmm.hongguo",
