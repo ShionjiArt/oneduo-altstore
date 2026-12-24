@@ -18,6 +18,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.2.0",
+          "buildVersion": "162",
+          "date": "2026-12-24T15:18:04Z",
+          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361,
+          "sha256": "50b66ea9f3c0d163d9b2a8bf9ca9eb0be914e75b86b2f8704b8707e6f4e729b1",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.2",
           "buildVersion": "161",
           "date": "2026-12-22T10:39:03Z",
@@ -26,25 +36,16 @@
           "size": 24562638,
           "sha256": "f899a7b0424d3b8c86f2290a61da018a04b9e5172a3837bb5cf0e580d29b8e9d",
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.1.1",
-          "buildVersion": "160",
-          "date": "2026-12-21T13:07:22Z",
-          "localizedDescription": "DouDuo 3.1.1\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/douduo/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189,
-          "sha256": "0115f7e0c4d0595de6c18a8c7d433a4f65b49ff6f52b62798947ef0e464a02af",
-          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
+          "NSCameraUsageDescription": "发布作品时拍摄视频或照片，扫电视上的二维码",
+          "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸",
           "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
           "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
-          "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+          "NSPhotoLibraryUsageDescription": "发布作品、传电视壁纸时从相册选择视频或图片"
         }
       }
     },
@@ -59,6 +60,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.1",
+          "buildVersion": "59",
+          "date": "2026-12-24T15:38:25Z",
+          "localizedDescription": "果多 2.1 · 遥控整个电视 · 壁纸广场 · 定时关闭\n\n电视\n- 遥控器能控制整个电视，不只是果多 TV；只列出连得上的电视\n- 安装到电视：除了果多 TV，也能装抖多 TV\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览、点赞、一键传到电视，也能下载到相册；上传可匿名\n\n播放页\n- 定时关闭：15 / 30 / 60 / 90 分钟，或看完 1 / 2 / 3 / 5 集后暂停\n- 「更多」里加防误触开关：打开后单击先出暂停键\n- 灵动岛进度圈可以选颜色，默认彩虹\n- Duo 展开内屏：沉浸时可以保留时间和信号，进度圈绕着它走\n- 修复来回翻集时画面反复消失\n\n首页和设置\n- 专辑架新增西饭、河马两架，可以连续翻页\n- 打开设置时盒面视频会暂停，关掉后从原处接着放\n- 设置归成几类，点进去再看\n\n使用前要知道\n- 控制整个电视、安装应用、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.1/GuoDuo-2.1-unsigned.ipa",
+          "size": 16441690,
+          "sha256": "deec8d3753aa7e71e8b689c99e8350123674a7eb2eaaeb616e084e5e02702689",
+          "minOSVersion": "18.4"
+        },
+        {
           "version": "2.0",
           "buildVersion": "58",
           "date": "2026-12-21T16:10:10Z",
@@ -67,23 +78,14 @@
           "size": 15618057,
           "sha256": "67b7c7f19f3768870b2c0c8a9f6ceeb57f9fc24698b0fa0114c08499f34dc808",
           "minOSVersion": "18.4"
-        },
-        {
-          "version": "1.3.2",
-          "buildVersion": "57",
-          "date": "2026-12-18T06:19:07Z",
-          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://dl.oneduo.app/guoduo/v1.3.2/GuoDuo-1.3.2-unsigned.ipa",
-          "size": 11228658,
-          "sha256": "3585c2526e80400eb1488bee28de4a56ccd43e3a1a2dba2065f1b255976c67d0",
-          "minOSVersion": "18.4"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控。",
-          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
+          "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控或电视桌面。",
+          "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和电视桌面、传壁纸和用手机遥控。",
+          "NSPhotoLibraryAddUsageDescription": "把下载的壁纸和播放截图存到相册。"
         }
       }
     },
