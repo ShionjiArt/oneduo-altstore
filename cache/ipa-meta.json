@@ -1,6 +1,24 @@
 {
   "schema": 1,
   "ipas": {
+    "https://dl.oneduo.app/douduo/v3.3.0/DouDuo-3.3.0-unsigned.ipa": {
+      "bundleIdentifier": "me.rrmm.douduo",
+      "version": "3.3.0",
+      "buildVersion": "163",
+      "minOSVersion": "26.0",
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "发布作品时拍摄视频或照片，扫电视上的二维码",
+        "NSLocalNetworkUsageDescription": "抖多需要访问本地网络，才能找到家里的电视，看它正在播什么，给它装应用、传壁纸",
+        "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
+        "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
+        "NSPhotoLibraryUsageDescription": "发布作品、传电视壁纸时从相册选择视频或图片"
+      },
+      "size": 25364557,
+      "sha256": "dabe4052eb299116280740a1b415cd7f2dbe6fe7155291414f7580d93083a546",
+      "etag": "\"1e8b999dd57f656451802c23d922f86c\"",
+      "lastModified": "Fri, 25 Dec 2026 12:07:03 GMT"
+    },
     "https://dl.oneduo.app/douduo/v3.2.0/DouDuo-3.2.0-unsigned.ipa": {
       "bundleIdentifier": "me.rrmm.douduo",
       "version": "3.2.0",
@@ -19,22 +37,21 @@
       "etag": "\"93af49450def9ea841734b92dc67d9d2\"",
       "lastModified": "Thu, 24 Dec 2026 15:36:32 GMT"
     },
-    "https://dl.oneduo.app/douduo/v3.1.2/DouDuo-3.1.2-unsigned.ipa": {
-      "bundleIdentifier": "me.rrmm.douduo",
-      "version": "3.1.2",
-      "buildVersion": "161",
-      "minOSVersion": "26.0",
+    "https://dl.oneduo.app/guoduo/v2.2/GuoDuo-2.2-unsigned.ipa": {
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "version": "2.2",
+      "buildVersion": "60",
+      "minOSVersion": "18.4",
       "entitlements": [],
       "privacy": {
-        "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
-        "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
-        "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
-        "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+        "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控或电视桌面。",
+        "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和电视桌面、传壁纸和用手机遥控。",
+        "NSPhotoLibraryAddUsageDescription": "把下载的壁纸和播放截图存到相册。"
       },
-      "size": 24562638,
-      "sha256": "f899a7b0424d3b8c86f2290a61da018a04b9e5172a3837bb5cf0e580d29b8e9d",
-      "etag": "\"869da21a8570a39a3823bce464eee5c1\"",
-      "lastModified": "Tue, 22 Dec 2026 10:40:23 GMT"
+      "size": 16519079,
+      "sha256": "96e680a8b08f5c4c914582eb62d6e87fea2d04bd034d58273045ccc23bc6f573",
+      "etag": "\"6cb1783aa3cb97624ce9ed53c25ea53c\"",
+      "lastModified": "Fri, 25 Dec 2026 12:05:49 GMT"
     },
     "https://dl.oneduo.app/guoduo/v2.1/GuoDuo-2.1-unsigned.ipa": {
       "bundleIdentifier": "me.rrmm.hongguo",
@@ -51,21 +68,6 @@
       "sha256": "deec8d3753aa7e71e8b689c99e8350123674a7eb2eaaeb616e084e5e02702689",
       "etag": "\"2e681eb32d89311ab7215355aed67318\"",
       "lastModified": "Thu, 24 Dec 2026 15:44:35 GMT"
-    },
-    "https://dl.oneduo.app/guoduo/v2.0/GuoDuo-2.0-unsigned.ipa": {
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "version": "2.0",
-      "buildVersion": "58",
-      "minOSVersion": "18.4",
-      "entitlements": [],
-      "privacy": {
-        "NSCameraUsageDescription": "扫电视上的二维码，连接果多 TV 遥控。",
-        "NSLocalNetworkUsageDescription": "果多需要访问本地网络，才能找到你家里的电视、安装果多 TV 和用手机遥控。"
-      },
-      "size": 15618057,
-      "sha256": "67b7c7f19f3768870b2c0c8a9f6ceeb57f9fc24698b0fa0114c08499f34dc808",
-      "etag": "\"ca137d5226dd4e700e59c6662910dd23\"",
-      "lastModified": "Mon, 21 Dec 2026 16:12:42 GMT"
     },
     "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa": {
       "bundleIdentifier": "me.rrmm.yinduo",
